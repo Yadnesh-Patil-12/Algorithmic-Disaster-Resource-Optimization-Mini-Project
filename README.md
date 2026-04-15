@@ -71,45 +71,51 @@ This leads to:
 1. Clone the repository:
 ```bash
 git clone https://github.com/Yadnesh-Patil-12/disaster-resource-optimization.git
+
 Navigate to the project directory:
 cd disaster-resource-optimization
+
 Install dependencies:
 pip install -r requirements.txt
+
 Run the project:
 python main.py
+
 📊 Example Use Case
 Disaster: Flood in a region
+
 Input: Locations, available resources, affected population
+
 Output:
 Best routes for delivery
 Resource allocation plan
 Priority zones
+
 📈 Advantages
 Faster disaster response
 Better resource utilization
 Scalable system
 Data-driven decision making
+
 ⚠️ Limitations
 Depends on data accuracy
 Requires real-time updates
 Computational complexity for large datasets
+
 🔮 Future Scope
 Integration with AI/ML for prediction
 Real-time satellite data usage
 Mobile app for field responders
 Integration with government disaster systems
-🤝 Contributing
 
+🤝 Contributing
 Contributions are welcome!
 Feel free to fork the repo and submit a pull request.
 
 📜 License
-
 This project is licensed under the MIT License.
 
 📬 Contact
-
 Yadnesh Patil
 📧 workforyadnesh12@gmail.com
-
 🔗 GitHub: https://github.com/Yadnesh-Patil-12
